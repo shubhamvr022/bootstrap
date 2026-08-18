@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/bootstrap.min.css" />
+    <script src="/js/jquery.min.js"></script>
+    <script src="/js/bootstrap.min.js"></script>
+</head>
+<style>
+    button {
+        border-radius: 20px;
+        background-color: #1d6fb6;
+        color: white;
+    }
+</style>
+
+<body>
+    <div class="container-fluid">
+
+
+        <div class="row">
+            <div class="col-md-3 panel panel-default">
+                <h2>Your profile</h2>
+                <div class="panel-body text-center">
+                    <img src="rahhul.jpg" style="height: 100px; width:100px; border: thick double #32a1ce;"
+                        class="img-circle" />
+                </div>
+                <div class="detials text-center" style="margin-top:20px;">
+                    <h3>Rahul Gandhi</h3>
+                    <p>Politics Enthusiast</p>
+                </div>
+
+                <div class="D0 text-center" style="display:flex;justify-content:space-around;">
+                    <p><b>86</b></p>
+                    <p><b>1.1k</b></p>
+                    <p><b>-200M</b></p>
+
+                </div>
+                <div class="D1 text-center" style="display:flex; justify-content:space-around; margin-bottom:20px;">
+                    <p>posts</p>
+                    <p>Following</p>
+                    <p>Followers</p>
+                </div>
+
+                <div class="form-control"
+                    style="background-color:#1d6fb6; color:white; border-radius:20px; text-align: center;">
+                    <p>Upload new avatar</p>
+                </div>
+
+                <br>
+
+                <div class="form-control"
+                    style="background-color:white; color:blaCK; border-radius:40px; text-align: center;">
+                    <p>Delete</p>
+                </div>
+                <br>
+                <div class="bio text-center" style="font-weight:700;font-size:1rem;  font-weight: 700;">
+                    <h4>Your Bio</h4>
+                    <p>Aluu to Sona Maker</p>
+                </div>
+
+                <div class="quote">
+                    <p><b>"Nafrat ke bazaar mein mohabbat ki dukaan."</b></p>
+                    <span class="sym" style="font-size: 60px; color: #1d6fb6; padding:100px;">❝</span>
+                </div>
+            </div>
+
+
+            <div class="col-md-5 panel panel-default">
+                <h3>Edit Your personal Settings</h3>
+                <div class="panel-body text center">
+                </div>
+                <div class="FN" Style="display:flex; justify-content:space-around">
+                    <P><b>Full Name</b></P>
+                    <input type="text" palceholder="Enter your full Name"
+                        style="border-radius:20px; width:400px; align-items:center;">
+                </div>
+                <br>
+                <div class="title" style="display:flex; justify-content:space-around">
+                    <P><b>Title</b></P>
+                    <input type="text" palceholder="Enter your full Name"
+                        style="border-radius:20px; width:300px; align-items:center; margin-right:80px">
+                </div>
+                <br>
+                <div class="Email" style="display:flex; justify-content:space-around">
+                    <P><b>Email</b></P>
+                    <input type="text" palceholder="Enter your Email"
+                        style="border-radius:20px; width:300px; align-items:center; margin-right:80px">
+                </div>
+
+                <div class="birthday text-center">
+                    <h3>Birthday</h3>
+                </div>
+
+                <div class="entry" style="display:flex; justify-content:space-around;">
+                    <input type="date" id="date" style="border-radius:10px; width: 150px;">
+                    <input type="month" id="month" style="border-radius:10px;">
+                    <input type="Year" id="" style="border-radius:10px;">
+                </div>
+                <br>
+                <div class="col-md-2" style="display:flex; gap:250px; ">
+                    <p><b>Country</b></p>
+                    <div class="state" style="display:flex; gap:10px;">
+                        <p><b>State </b></p>
+                        <p><b>/</b></p>
+                        <p><b>Region</b></p>
+                        <p><b>/</b></p>
+                        <p><b>province</b></p>
+                    </div>
+                </div>
+                <br>
+
+                <div class="sr" style="display:flex;justify-content:space-between; gap: 30px;
+    margin-top: 20px;">
+                    <input type="country" id="country" style="border-radius:10px; width: 200px;display: flex;
+    flex-direction: column;width: 260px;
+    height: 35px;
+    border-radius: 20px;
+    padding-left: 10px;">
+                    <input type="state" id="state" style="border-radius:10px; width: 200px;display: flex;
+    flex-direction: column;width: 260px;
+    height: 35px;
+    border-radius: 20px;
+    padding-left: 10px;">
+                </div>
+                <br>
+
+                <div class="col-md-2" style="display:flex; gap:250px; ">
+                    <div class="postal_code" style="display:flex;gap: 10px;">
+                        <p><b>Postal</b></p>
+                        <p><b>code</b></p>
+                    </div>
+                    <div class="phone-no." style="display:flex; gap:10px;">
+                        <p><b>Phone</b></p>
+                        <p><b>Number</b></p>
+                    </div>
+                </div>
+                <br>
+
+                <div class="sr" style="display:flex;justify-content:space-between; gap: 30px;
+    margin-top: 20px;">
+                    <input type="country" id="country" style="border-radius:10px; width: 200px;display: flex;
+    flex-direction: column;width: 260px;
+    height: 35px;
+    border-radius: 20px;
+    padding-left: 10px;">
+                    <input type="state" id="state" style="border-radius:10px; width: 200px;display: flex;
+    flex-direction: column;width: 260px;
+    height: 35px;
+    border-radius: 20px;
+    padding-left: 10px;">
+                </div>
+                <br>
+
+                <div class="check" style="text-align:center;">
+                    <label>
+                        <input type="checkbox">
+                        I agree to receive notification emails from Sansad
+                    </label>
+                    <br>
+                    <br>
+                    <button>
+                        Upload Information
+                    </button>
+
+                </div>
+
+            </div>
+            
+            <!-- <div class="form-control"
+                    style="background-color:#1d6fb6; color:white; border-radius:20px; text-align: center;">
+                    <p>Upload new avatar</p>
+                </div> -->
+            
+
+    <div class="col-md-4 panel panel-default">
+        <h3>Your External Links</h3>
+        <div class="panel-body text center">
+                </div>
+                <div class="Fb_link">
+                    <P><b>Facebook URL :</b></P>
+                    <input type="text" palceholder="Enter your full Name"
+                        style="border-radius:20px; width:300px; align-items:center;">
+                </div>
+                <br>
+                <div class="tw_link">
+                    <P><b>Twitter URL :</b></P>
+                    <input type="text" palceholder="Enter your full Name"
+                        style="border-radius:20px; width:300px; align-items:center;">
+                </div>
+                <br>
+                <div class="Blogger_link">
+                    <P><b>Blogger URL :</b></P>
+                    <input type="text" palceholder="Enter your full Name"
+                        style="border-radius:20px; width:300px; align-items:center;">
+                </div>
+                <br>
+                <div class="go_link">
+                    <P><b>Google+ URL :</b></P>
+                    <input type="text" palceholder="Enter your full Name"
+                        style="border-radius:20px; width:300px; align-items:center;">
+                </div>
+                <br>
+                <div class="lin_link">
+                    <P><b>Linkedin URL :</b></P>
+                    <input type="text" palceholder="Enter your full Name"
+                        style="border-radius:20px; width:300px; align-items:center;">
+                </div>
+                <br>
+                <div class="website_link">
+                    <P><b>Website URL :</b></P>
+                    <input type="text" palceholder="Enter your full Name"
+                        style="border-radius:20px; width:300px; align-items:center;">
+                </div>
+<br>
+ <div class="check" style="text-align:center;">
+                
+                    <button>
+                        Save & Update
+                    </button>
+
+                </div>
+
+    </div>
+    </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <link rel="stylesheet" href="/css/bootstrap.min.css" />
+    <script src="/js/jquery.min.js"></script>
+    <script src="/js/bootstrap.min.js"></script>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="navbar navbar-inverse">
+            <div class="navbar-brand">
+                <a href="navbar0.html">CIIT</a>
+            </div>
+
+            <ul class="nav navbar-nav">
+                <li><a href="home.html"><span style="color:skyblue" class="glyphicon glyphicon-home"></span></a>Home
+                </li>
+                <li><a href="about.html"><span style="color:aquamarine"
+                            class="glyphicon glyphicon-user"></span></a>about</li>
+                <li><a href="training.html">training<span style="color:skyblue"
+                            class="glyphicon glyphicon-wrench"></span></a></li>
+                <li><a href="#" class="dropdown-toggle" data-toggle="dropdown"><span class="caret"></span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Dot Net</a></li>
+                        <li><a href="#">java</a></li>
+                        <li><a href="#">Python</a></li>
+                        <li><a href="#">Testing</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="Event.html">Event<span style="color:skyblue"
+                            class="glyphicon glyphicon-bullhorn"></span></a></li>
+            </ul>
+        </div>
+        <div class="container">
+            <h2>Welcome to My website</h2>
+            <button class="btn btn-success" data-toggle="modal" data-target="#mycar">Enquiry-Form</button>
+            <div class="modal" id="mycar">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+
+                        <div class="modal-header"
+                            style="display:flex; gap: 20px; justify-content:center; height: 80px;;">
+                            <h2><b>Enquiry</b></h2>
+                            <div class="now" style="color:orange">
+                                <h2><b>Now</b></h2>
+                            </div>
+
+
+                        </div>
+                        <div class="modal-body" style="height: 270px; width: 598px;">
+                            <div class="form-group">
+                                <div class="n7c" style="justify-content: space-around;">
+                                    <div class="col-md-6">
+                                        <label>Name of Applicant</label>
+                                        <input type="text" class="form-control" placeholder="Enter your Name" />
+                                    </div>
+
+
+                                    <div class="form-group">
+                                        <div class="col-md-6">
+                                            <label>Contact</label>
+                                            <input type="text" class="form-control"
+                                                placeholder="Enter your Contact no." />
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <br>
+                            <div class="form-group" style="margin-top: 50px;">
+                                <div class="col-md-6">
+                                    <label>Email</label>
+                                    <input type="text" class="form-control" placeholder="Enter your Email" />
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="col-md-6" >
+                                    <label>Training Type</label>
+
+                                    <select class="form-control" style="min-width:200px;width: 20px;
+max-width: 20px;
+display: flex;
+flex-direction: column;>
+                                        <option value="">Select Training</option>
+                                        <option>Dot Net</option>
+                                        <option>Java</option>
+                                        <option>Python</option>
+                                        <option>Testing</option>
+                                    </select>
+
+                                </div>
+<br>
+                                <div class="form-group" style="margin-top: 50px;">
+                                <div class="col-md-12">
+                                    <label>Description</label>
+                                    <input type="text" class="form-control" placeholder="describe Here" style="Padding:35px; border-radius:10px;" />
+                                </div>
+                            </div>
+                            </div>
+
+                          
+                        </div>
+                        <div class="modal-footer">
+                        <button class="btn btn-warning">Submit</button>
+                        <button class="btn btn-danger" data-dimiss="modal">Cancel</button>
+                    </div>
+                    
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+ </div>
+</div>
+    
+
+</body>
+
+</html>
